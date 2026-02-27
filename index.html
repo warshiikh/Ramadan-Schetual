@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadan Daily Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌙 Ramadan Schedule</h1>
+            <p>iftar remains</p>
+            <h6 id="data-iftar"></h6>
+            <p id="date-display"></p> 
+        </header>
+
+        <section class="form-card">
+            <form id="task-form">
+                <div class="input-group">
+                    <input type="text" id="task-title" placeholder="Activity Name" required>
+                    <input type="time" id="task-time" required>
+                    <select id="task-category">
+                        <option value="Worship">Worship</option>
+                        <option value="Work/Study">Work/Study</option>
+                        <option value="Family">Family</option>
+                        <option value="Health">Health</option>
+                    </select>
+                </div>
+                <button type="submit" id="add-btn">Add Task</button>
+            </form>
+        </section>
+
+        <div class="table-container">
+            <div class="task-table">
+                <div class="table-header">
+                    <div class="col">Done</div>
+                    <div class="col">Activity</div>
+                    <div class="col">Time</div>
+                    <div class="col">Category</div>
+                    <div class="col">Action</div>
+                </div>
+                <div id="task-list-body">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Ramadan Planner &copy; 2026</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
